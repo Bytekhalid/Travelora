@@ -28,10 +28,11 @@ Kullanılan Teknolojiler
 Proje Dosya Yapısı
 
 Travelora/
-├── index.html
+├── home.html
 ├── destinations.html
-├── guide.html
+├── travelguide.html
 ├── contact.html
+├── aboutus.html
 ├── css/
 │   └── style.css
 └── images/
