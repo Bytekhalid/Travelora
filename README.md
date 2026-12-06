@@ -16,6 +16,8 @@ Website Pages
 Technologies Used
 - HTML5
 - CSS3
+
+
 Project File Structure
 
 Travelora/
