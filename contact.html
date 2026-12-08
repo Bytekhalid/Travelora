@@ -6,13 +6,13 @@
 </head>
 <body>
   <div>
-    Titre: Get in Touch
-    Description WE'd Love to Hear From You.
+    <h1>Get in Touch</h1>
+    <p><i>WE'd Love to Hear From You</i></p> 
     Petite image de voyage.
   </div>
 
   <div>
-    Contact Information
+    <h1>Talk to us</h1>
 
     Email
     Phone
@@ -22,8 +22,15 @@
   <div>
     <form action="action_page.php" method="POST">
       <div>
-        <label for="fname">Full name:</label>
-        <input type="text" id="fname" name="fname" placeholder="Full Name" required maxlength="30">
+        <label for="firstname">First name:</label>
+        <input type="text" id="firstname" name="firstname" placeholder="First Name" required maxlength="30">
+      </div>
+
+      <br>
+
+      <div>
+        <label for="lastname">Last name:</label>
+        <input type="text" id="lastname" name="lastname" placeholder="Last Name" required maxlength="30">
       </div>
 
       <br>
@@ -36,8 +43,8 @@
       <br>
 
       <div>
-        <label for="fsubject">Subject:</label>
-        <input type="text" id="subject" name="fsubject" placeholder="Subject" required maxlength="30">
+        <label for="fphone">Phone Number:</label>
+        <input type="tel" id="subject" name="fphone" placeholder="Phone number" required maxlength="30">
       </div>
 
       <br>
@@ -61,15 +68,51 @@
       
     </form>
   </div>
-  <div>
-    <footer>
-      Logo travelora?
-      Navigation 
-      copiright
-      reaseaux sociaux
+  <footer style="background-color: gray">
+        <h1>Travelora.</h1>
+        <p><i>Discover the world, one journey at a time.</i></p>
 
+        <hr>
+
+        <div>
+
+        <h1>Quik Links</h1>
+        
+        <a href="home.html" target =_self title="This take u to Home" class="footer">
+          Home
+        </a>
+        <a href="destinations.html" target =_self title="This take u to Destinations" class="footer">
+          Destinations
+        </a>
+        <a href="travelguide.html" target =_self title="This take u to Travel Guide" class="footer">
+          Travel Guide
+        </a>
+        <a href="aboutus.html" target =_self title="This take u to About Us" class="footer">
+          About Us
+        </a>
+        <a href="contact.html" target =_self title="This take u to Contact" class="footer">
+          Contact
+        </a>
+        </div>
+      
+        <hr>
+
+        <div> 
+
+        <h1>Contact Us</h1>
+
+        Email: travelora@gmail.com
+
+        <br>
+
+        Follow us on social media
+
+        <hr>
+        
+        </div>
+      
+
+        <h4 style="text-align: center;">&copy; 2026 Travelora. All Rights Reserved.</h4>
     </footer>
-  </div>
-  
-
 </body>
+</html>
