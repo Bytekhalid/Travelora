@@ -36,13 +36,13 @@ HTML
 
 Farklı sayfaların içeriğini ve yapısını düzenlemek için HTML kullandım.
 
-- <header> logo ve gezinme menüsünü içerir.
-- <nav> ziyaretçilerin sayfalar arasında geçiş yapmasını sağlayan bağlantıları gruplar.
-- <main> her sayfanın ana içeriğini içerir.
-- <section> aynı konuyla ilgili öğeleri bir araya getirir.
-- <article> bir destinasyon veya seyahat tavsiyesi kartının içeriğini gruplar.
-- <h1>, <h2> ve <h3> başlıkları bilgileri önem sırasına göre düzenler.
-- <img> görselleri gösterir. alt özelliği her görsel için metin açıklaması sağlar.
+- `<header>` logo ve gezinme menüsünü içerir.
+- `<nav>` ziyaretçilerin sayfalar arasında geçiş yapmasını sağlayan bağlantıları gruplar.
+- `<main>` her sayfanın ana içeriğini içerir.
+- `<section>` aynı konuyla ilgili öğeleri bir araya getirir.
+- `<article>` bir destinasyon veya seyahat tavsiyesi kartının içeriğini gruplar.
+- `<h1>`, `<h2>` ve `<h3>` başlıkları bilgileri önem sırasına göre düzenler.
+- `<img>` görselleri gösterir. alt özelliği her görsel için metin açıklaması sağlar.
 - Listeler tavsiyeleri, hazırlık adımlarını ve gerekli eşyaları düzenli biçimde sunar.
 - İletişim formunda etiketler, giriş alanları, metin kutusu ve sıfırlama ile gönderme düğmeleri bulunur.
 - Gezinme bağlantıları HTML sayfalarını birbirine bağlar.
@@ -54,10 +54,10 @@ Sayfaların görünümünü belirlemek için tüm sayfalarda kullanılan style.c
 - Sıfırlama kuralı, varsayılan kenar boşluklarını kaldırır ve öğelerin boyutlarını daha kolay kontrol etmeyi sağlar.
 - Flexbox, başlıktaki logoyu ve menüyü hizalar.
 - CSS Grid, kartları kullanılabilir ekran genişliğine göre sütunlara yerleştirir.
-- .card, .btn, .center ve .info-list gibi tekrar kullanılabilir sınıflar benzer öğelere tutarlı bir görünüm verir.
+- `.card`, `.btn`, `.center` ve `.info-list` gibi tekrar kullanılabilir sınıflar benzer öğelere tutarlı bir görünüm verir.
 - Görsel kuralları resimlerin boyutlarını ayarlar. object-fit: cover, görseli bozmadan ayrılan alanı doldurur.
-- :hover efektleri, imleç kartların veya düğmelerin üzerine geldiğinde görünümü değiştirir.
-- @media kuralı, 700 pikselden dar ekranlarda sayfa düzeninin bazı bölümlerini değiştirir.
+- `:hover` efektleri, imleç kartların veya düğmelerin üzerine geldiğinde görünümü değiştirir.
+- `@media` kuralı, 700 pikselden dar ekranlarda sayfa düzeninin bazı bölümlerini değiştirir.
 
 Kullanılan Teknolojiler
 
