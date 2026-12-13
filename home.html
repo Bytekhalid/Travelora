@@ -1,127 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Travelora</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <!--Navbar-->
-    <header>
-    <h1>Travelora</h1>
-    <div>
-      <a href="home.html" target =_self title="This take u to Home" class="navbar">
-        <b>Home</b>
-      </a>
-      <a href="destinations.html" target =_self title="This take u to Destinations" class="navbar">
-        <b>Destinations</b>
-      </a>
-      <a href="travelguide.html" target =_self title="This take u to Travel Guide" class="navbar">
-        <b>Travel Guide</b>
-      </a>
-      <a href="aboutus.html" target =_self title="This take u to About Us" class="navbar">
-        <b>About Us</b>
-      </a>
-      <a href="contact.html" target =_self title="This take u to Contact" class="navbar">
-        <b>Contact</b>
-      </a>
-      </div>
+    <header class="site-header">
+     <a href="home.html" class="logo">Travelora</a>
+     <nav class="navbar">
+      <ul>
+        <li><a href="home.html" title="Go to Home">Home</a></li>
+        <li><a href="destinations.html" title="Go to Destinations">Destinations</a></li>
+        <li><a href="travelguide.html" title="Go to Travel Guide">Travel Guide</a></li>
+        <li><a href="aboutus.html" title="Go to About Us">About Us</a></li>
+        <li><a href="contact.html" title="Go to Contact">Contact</a></li>
+      </ul>
+     </nav>
     </header>
-    <hr>
     <!--main page-->
     <main>
       <a href="destinations.html">
-        <img src="images/Tropical.jpeg" height="300px" width="100%", alt="Tropical Paradise" title="Maldives">
+        <img src="images/tropical.jpeg" alt="Tropical Paradise" title="Maldives">
       </a>
 
       <p><i>Discover the World, One Journey at a Time.</i></p>
       <p>Explore amazing destinations, discover new cultures, and make unforgettable memories with Travelora.</p>
 
-      <a href="destinations.html">
-        <button>Explore Destinations</button>
+      <a href="destinations.html" class="btn">
+        Explore Destinations
       </a>
 
       <hr>
 
       <h1>Popular Destinations</h1>
       <a href="destinations.html">
-        <img src="images/Paris,France.jpeg" height="20%" width="32%", alt="Paris, France" title="France">
+        <img src="images/paris.jpeg" alt="Paris, France" title="France">
       </a>
       <a href="destinations.html">
-        <img src="images/Istanbul,Türkiye.jpeg" height="20%" width="32%", alt="Istanbul, Turkey" title="Turkey">
+        <img src="images/istanbul.jpeg" alt="Istanbul, Turkey" title="Turkey">
       </a>
       <a href="destinations.html">
-        <img src="images/Bali, Indonesia.jpeg" height="20%" width="32%", alt="Bali, Indonesia" title="Indonesia">
+        <img src="images/bali.jpeg" alt="Bali, Indonesia" title="Indonesia">
       </a>
       <hr>
       <h1>Travel Tips</h1>
-      <img src="images/TravelTips.jpeg" height="200px" width="100%", alt="Travel Tips" title="Travel Tips">
+      <img src="images/travelTips.jpeg" alt="Travel Tips" title="Travel Tips">
       <p>Get useful tips to make your journey easier and more enjoyable.</p>
       <h4>Prepare for your trip.</h4>
       <h4>Choose your destination.</h4>
       <h4>Learn about local cultures.</h4>
       <hr>
       <h1>Why Travelora?</h1>
-      <img src="images/Desert_.jpeg" height="200px" width="100%", alt="Desert" title="Sahara">
+      <img src="images/desert.jpeg" alt="Desert" title="Sahara">
       <ul>
         <li>Discover new places.</li>
         <li>Find travel inspiration.</li>
         <li>Explore different cultures.</li>
       </ul>
-      <h1>Call to Action</h1>
-      <img src="images/CallToAction.jpeg"  height="200px" width="100%", alt="CTA" title="Call To Action">
+      <h1>Ready for Your Next Adventure?</h1>
+      <img src="images/calltoaction.jpeg" alt="CTA" title="Call To Action">
       <p>Ready for Your Next Adventure?</p>
       <p>Start exploring the world and discover your next destination with Travelora.</p>
-      <a href="">
-        <button>Discover More</button>
+      <a href="destinations.html" class="btn">
+        Discover More
       </a>
     </main>
-      
+    <!--Footer-->
     <footer>
-        <h1>Travelora.</h1>
-        <p><i>Discover the world, one journey at a time.</i></p>
-
-        <hr>
-
-        <div>
-
-        <h1>Quik Links</h1>
-        
-        <a href="home.html" target =_self title="This take u to Home" class="footer">
-          Home
-        </a>
-        <a href="destinations.html" target =_self title="This take u to Destinations" class="footer">
-          Destinations
-        </a>
-        <a href="travelguide.html" target =_self title="This take u to Travel Guide" class="footer">
-          Travel Guide
-        </a>
-        <a href="aboutus.html" target =_self title="This take u to About Us" class="footer">
-          About Us
-        </a>
-        <a href="contact.html" target =_self title="This take u to Contact" class="footer">
-          Contact
-        </a>
-        </div>
-      
-        <hr>
-
-        <div> 
-
-        <h1>Contact Us</h1>
-
-        Email: travelora@gmail.com
-
-        <br>
-
-        Follow us on social media
-
-        <hr>
-        
-        </div>
-      
-
-        <h4 id="copyright">&copy; 2026 Travelora. All Rights Reserved.</h4>
+      <h4>&copy; 2026 Travelora. All Rights Reserved.</h4>
     </footer>
   </body>
 </html>

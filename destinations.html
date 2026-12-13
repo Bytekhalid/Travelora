@@ -1,79 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
   <title>Destinations</title>
 </head>
 <body>
-  <header>
-    <h1>DISCOVER THE WORLD</h1>
-    petite description de la paysage
+  <header class="site-header">
+     <a href="home.html" class="logo">Travelora</a>
+     <nav class="navbar">
+      <ul>
+        <li><a href="home.html" title="Go to Home">Home</a></li>
+        <li><a href="destinations.html" title="Go to Destinations">Destinations</a></li>
+        <li><a href="travelguide.html" title="Go to Travel Guide">Travel Guide</a></li>
+        <li><a href="aboutus.html" title="Go to About Us">About Us</a></li>
+        <li><a href="contact.html" title="Go to Contact">Contact</a></li>
+      </ul>
+     </nav>
   </header>
-
-  <div>
-    Explore Destinations
-    Titre: Explore our Destinations
-    presenter 6 destinations sous forme de cartes
-    Nom de la destination
-    Pays.
-    Petite description.
-    Bouton learn more.
-
-    destinations:
-    Istanbul Turkiye
-    Cappadocia, Turkiye
-    paris france
-    Marrakesch Morocco
-    Tokyo Japan
-    Agadez Niger
-  </div>
-  <div>
-    <footer style="background-color: gray">
-        <h1>Travelora.</h1>
-        <p><i>Discover the world, one journey at a time.</i></p>
-
-        <hr>
-
-        <div>
-
-        <h1>Quik Links</h1>
-        
-        <a href="home.html" target =_self title="This take u to Home" class="footer">
-          Home
-        </a>
-        <a href="destinations.html" target =_self title="This take u to Destinations" class="footer">
-          Destinations
-        </a>
-        <a href="travelguide.html" target =_self title="This take u to Travel Guide" class="footer">
-          Travel Guide
-        </a>
-        <a href="aboutus.html" target =_self title="This take u to About Us" class="footer">
-          About Us
-        </a>
-        <a href="contact.html" target =_self title="This take u to Contact" class="footer">
-          Contact
-        </a>
+  <section class="page-banner">
+    <h1 >DISCOVER THE WORLD</h1>
+  </section>
+  <main>
+    <div>
+    <h2>Explore our Destinations</h2>
+    <section class="cards">
+      <article class="card">
+        <img src="images/istanbul.jpeg" alt="Istanbul">
+        <div class="card-body">
+          <p class="country">Turkey</p>
+          <p>
+            Straddling two continents across the shimmering waters of the Bosphorus, 
+            Istanbul is a captivating metropolis where ancient history meets vibrant modern energy. 
+            From the iconic domes of the Hagia Sophia and the Blue Mosque to the aromatic, bustling alleys of the Grand Bazaar,
+            every neighborhood reveals a new story. Whether you are taking a sunset ferry ride, savoring authentic street food, 
+            or exploring the trendy streets of Karaköy and Kadıköy, Istanbul promises an unforgettable sensory journey.
+          </p>
         </div>
-      
-        <hr>
-
-        <div> 
-
-        <h1>Contact Us</h1>
-
-        Email: travelora@gmail.com
-
-        <br>
-
-        Follow us on social media
-
-        <hr>
-        
+      </article>
+      <article class="card">
+        <img src="images/capadocia.jpeg" alt="Cappadocia">
+        <div class="card-body">
+          <p class="country">Turkey</p>
+          <p>
+            Famous for its surreal, moon-like landscape of towering rock formations and "fairy chimneys," 
+            Cappadocia feels like stepping into another world. At dawn, hundreds of colorful hot air balloons drift silently 
+            over ancient valleys and hidden cave dwellings, creating one of the most iconic sights on Earth. 
+            Whether you are staying in a luxury cave hotel, hiking through the Rose Valley, or exploring 
+            centuries-old underground cities, Cappadocia offers a magical blend of natural wonder and rich history.
+          </p>
         </div>
-      
-
-        <h4 style="text-align: center;">&copy; 2026 Travelora. All Rights Reserved.</h4>
-    </footer>
-  </div>
+      </article>
+      <article class="card">
+        <img src="images/tokyo.jpeg" alt="Tokyo">
+        <div class="card-body">
+          <p class="country">Japan</p>
+          <p>
+            A dazzling metropolis of contrasts, Tokyo seamlessly blends centuries-old heritage with cutting-edge modernity. 
+            Step from the tranquil, incense-filled grounds of Senso-ji Temple into the electric energy of Shibuya 
+            Crossing and the neon-lit towers of Shinjuku. Whether you are savoring world-class sushi at a local counter, 
+            strolling beneath cherry blossoms in Ueno Park, or exploring quirky pop-culture districts like Akihabara, 
+            Tokyo offers an endless array of unforgettable experiences.
+          </p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/paris.jpeg" alt="Paris">
+        <div class="card-body">
+          <p class="country">France</p>
+          <p>
+            Renowned worldwide for its artistic heritage, iconic architecture, and exquisite cuisine, 
+            Paris enchants visitors at every turn. Stroll along the romantic banks of the Seine, 
+            admire masterpieces at the Louvre, or watch the Eiffel Tower sparkle against the night sky. 
+            Whether you are sipping espresso at a sidewalk café in Le Marais, exploring the charming cobblestone 
+            streets of Montmartre, or indulging in freshly baked pastries, Paris offers an unforgettable blend of elegance 
+            and culture.
+          </p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/marrakech.jpeg" alt="Marrakech">
+        <div class="card-body">
+          <p class="country">Morocco</p>
+          <p>
+            Famous for its terracotta-walled medina, bustling souks, and rich sensory atmosphere, 
+            Marrakech is a captivating gateway to Moroccan culture. Lose yourself in the labyrinthine 
+            alleys filled with colorful spices, intricate lanterns, and handcrafted treasures, 
+            before stepping into the tranquil oasis of the Majorelle Garden. As dusk falls, experience 
+            the lively energy of Jemaa el-Fnaa square, savor aromatic tagines, and unwind in a traditional 
+            riad for a truly enchanting escape.
+          </p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/agadez.jpeg" alt="Agadez">
+        <div class="card-body">
+          <p class="country">Niger</p>
+          <p>
+            Nestled at the edge of the vast Sahara Desert, Agadez is a legendary crossroads of Tuareg culture and ancient caravan routes. 
+            Famous for its striking Sudano-Sahelian mud-brick architecture, the city is crowned by the iconic Grand Mosque of Agadez, 
+            whose towering earthen minaret rises dramatically against the desert sky. Wander through vibrant artisan markets known for 
+            intricate silver jewelry, explore the nearby dramatic landscapes of the Aïr Mountains, and experience the timeless magic 
+            of Saharan hospitality.
+          </p>
+        </div>
+      </article>
+    </section>
+    </div>
+  </main>
+  <footer>
+        <h4>&copy; 2026 Travelora. All Rights Reserved.</h4>
+  </footer>
 </body>
 </html>
