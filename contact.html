@@ -20,38 +20,46 @@
      </nav>
   </header>
 
-  <section class="page-banener">
+  <section class="page-banner">
     <h1>Get in Touch</h1>
-    <p><i>We'd Love to Hear From You</i></p> 
+    <p><i>We'd Love to Hear From You</i></p>
   </section>
 
   <main>
-    <h1>Talk to Us</h1>
+    <h2>Talk to Us</h2>
+
     <form action="action_page.php" method="POST">
+
       <div class="field">
         <label for="firstname">First name:</label>
         <input type="text" id="firstname" name="firstname" placeholder="First Name" required maxlength="30">
       </div>
+
       <div class="field">
         <label for="lastname">Last name:</label>
         <input type="text" id="lastname" name="lastname" placeholder="Last Name" required maxlength="30">
       </div>
+
       <div class="field">
         <label for="email">Email:</label>
         <input type="email" id="email" name="email" placeholder="address@gmail.com" required>
       </div>
+
       <div class="field">
         <label for="fphone">Phone Number:</label>
         <input type="tel" id="fphone" name="fphone" placeholder="Phone number" required maxlength="30">
       </div>
+
       <div class="field">
-        <label for="messaj">Message:</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-      </div> 
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+      </div>
+
       <div class="form-buttons">
         <input type="reset">
         <input type="submit">
-      </div>     
+      </div>
+
     </form>
   </main>
   
