@@ -46,6 +46,7 @@ Farklı sayfaların içeriğini ve yapısını düzenlemek için HTML kullandım
 - Listeler tavsiyeleri, hazırlık adımlarını ve gerekli eşyaları düzenli biçimde sunar.
 - İletişim formunda etiketler, giriş alanları, metin kutusu ve sıfırlama ile gönderme düğmeleri bulunur.
 - Gezinme bağlantıları HTML sayfalarını birbirine bağlar.
+- İletişim formu HTML ile oluşturulmuştur. Ziyaretçilerin bilgilerini ve mesajlarını girmelerine olanak tanır. Formun action özelliği action_page.php dosyasını       gösterir ve form POST yöntemini kullanır. Gönderilen verileri işlemek için projede bir PHP dosyası bulunmadığından form gönderimi çalışmaz ve hata gösterebilir.    Bu proje kapsamında PHP işlenmediği için sunucu tarafındaki veri işleme bölümü yapılmamıştır.
 
 CSS
 
